@@ -32,10 +32,10 @@ Final model: **Gradient Boosting** (`HistGradientBoostingClassifier`), decision 
 
 | Model | CV ROC AUC | CV F1 (at 0.50) |
 |---|---|---|
-| Gradient Boosting | 0.937 Â± 0.005 | 0.775 |
-| Random Forest | 0.928 Â± 0.010 | 0.752 |
-| Logistic Regression | 0.918 Â± 0.010 | 0.747 |
-| Decision Tree | 0.910 Â± 0.005 | 0.726 |
+| Gradient Boosting | 0.937 ± 0.005 | 0.775 |
+| Random Forest | 0.928 ± 0.010 | 0.752 |
+| Logistic Regression | 0.918 ± 0.010 | 0.747 |
+| Decision Tree | 0.910 ± 0.005 | 0.726 |
 | Baseline | 0.500 | 0.000 |
 
 ## Charts
